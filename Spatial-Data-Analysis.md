@@ -1,0 +1,1 @@
+* [Map projections in ggplot2](http://rpsychologist.com/working-with-shapefiles-projections-and-world-maps-in-ggplot)
